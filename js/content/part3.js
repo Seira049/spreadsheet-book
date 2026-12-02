@@ -50,7 +50,7 @@ ${quiz('q1')}`,
   <tr><td>${sc('Alt+=')}</td><td>AutoSum</td></tr>
   <tr><td>${sc('Ctrl+`')}</td><td>Show all formulas instead of results</td></tr>
   <tr><td>${sc('Ctrl+Page Down')} / ${sc('Ctrl+Page Up')}</td><td>Next / previous sheet</td></tr>
-  <tr><td>${sc('F4')}</td><td>Toggle $ in a reference while editing; repeat last action otherwise</td></tr>
+  <tr><td>${sc('F4')}</td><td>${M ? 'Toggle $ in a reference while editing' : 'Toggle $ in a reference while editing; repeat last action otherwise'}</td></tr>
 </table>
 ${quiz('q1')}`,
         quizzes: {

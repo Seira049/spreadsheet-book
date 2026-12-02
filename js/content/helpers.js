@@ -24,6 +24,7 @@
       'Ctrl+Page Down': 'Option+→',    // next sheet
       'Ctrl+Page Up': 'Option+←',      // previous sheet
       'Enter': 'Return',
+      'F2': 'Fn+F2',                   // MacBook function keys need fn
     },
     sheets: {
       'F4': 'Fn+F4',
@@ -32,6 +33,7 @@
       'Ctrl+Alt+M': 'Cmd+Option+M',
       'Alt+/': 'Option+/',
       'Enter': 'Return',
+      'F2': 'Fn+F2',
     },
   };
   const MAC_KEY = { Ctrl: 'Cmd', Alt: 'Option' };

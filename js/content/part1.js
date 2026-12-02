@@ -516,7 +516,7 @@ ${quiz('q1')}`,
   <tr><td>${code('B$1')}</td><td>Column moves, row locked</td></tr>
   <tr><td>${code('$B1')}</td><td>Column locked, row moves</td></tr>
 </table>
-${tip(`<p>While editing a formula, put the cursor on a reference and press ${sc('F4')}. It cycles B1 → $B$1 → B$1 → $B1. The practice sheet supports F4 too.</p>`)}
+${tip(`<p>While editing a formula, put the cursor on a reference and press ${sc('F4')}. It cycles B1 → $B$1 → B$1 → $B1. ${M ? (X ? `In the practice sheet below, press ${k('F4')} (${k('fn')}+${k('F4')} on a MacBook) instead, because ⌘+T opens a new browser tab.` : `The practice sheet supports ${k('F4')} too.`) : 'The practice sheet supports F4 too.'}</p>`)}
 <h3>Practice</h3>
 ${grid('g')}
 ${quiz('q1')}`,
